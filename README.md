@@ -1,6 +1,6 @@
 # Dashboard „Data Jobs” z wykorzystaniem Power BI
 
-![Dashboard strona 1](/Obrazki/Snapshot1.PNG)
+![Dashboard strona 1](/Images/Snapshot1.PNG)
 
 ## Wprowadzenie
 
@@ -21,12 +21,12 @@ Projekt ten odpowiada na powszechny problem rozproszenia informacji o rynku prac
 ## Przegląd Dashboardu 
 
 ### Strona 1: Ogólna ocena sytuacji rynkowej 
-![Dashboard strona 1](/Obrazki/Snapshot1.PNG)
+![Dashboard strona 1](/Images/Snapshot1.PNG)
 
 Na stronie głównej dashboardu znaleźć można kluczowe wskaźniki **KPI** rynku pracy (m.in. **całkowitą liczbę ofert, medianę wynagrodzeń i topowe stanowiska**), umożliwiające **natychmiastową** i **intuicyjną** ocenę sytuacji rynkowej. 
 
 ### Strona 2: Szczegółowa analiza stanowisk (Drill Through)
-![Dashboard strona 2](/Obrazki/Snapshot%202.PNG)
+![Dashboard strona 2](/Images/Snapshot%202.PNG)
 
 Ta sekcja umożliwia szczegółową analizę wybranych stanowisk. Interaktywne przejście ze **Strony 1** pozwala użytkownikowi zagłębić się w dane konkretnej roli, prezentując **przedziały wynagrodzeń, statystyki dotyczące pracy zdalnej, najpopularniejsze portale rekrutacyjne** oraz **globalną mapę** geolokalizacji ofert.
 
